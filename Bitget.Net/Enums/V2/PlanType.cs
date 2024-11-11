@@ -11,39 +11,29 @@ namespace Bitget.Net.Enums.V2
     public enum PlanType
     {
         /// <summary>
-        /// Trigger order
-        /// </summary>
-        [Map("pl")]
-        TriggerOrder,
-        /// <summary>
         /// Take profit
         /// </summary>
-        [Map("profit_plan", "tp")]
+        [Map("profit_plan")]
         TakeProfit,
         /// <summary>
         /// Stop loss
         /// </summary>
-        [Map("loss_plan", "sl")]
+        [Map("loss_plan")]
         StopLoss,
         /// <summary>
         /// Trailing stop
         /// </summary>
-        [Map("moving_plan", "track")]
+        [Map("moving_plan")]
         TailingStop,
-        /// <summary>
-        /// Trailing TP/SL
-        /// </summary>
-        [Map("mtpsl")]
-        TailingTpSl,
         /// <summary>
         /// Position take profit
         /// </summary>
-        [Map("pos_profit", "ptp")]
+        [Map("pos_profit")]
         PositionTakeProfit,
         /// <summary>
         /// Position stop loss
         /// </summary>
-        [Map("pos_loss", "psl")]
+        [Map("pos_loss")]
         PositionStopLoss
     }
 }
