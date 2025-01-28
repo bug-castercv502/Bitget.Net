@@ -41,5 +41,30 @@ namespace Bitget.Net.Objects.Models.V2
         /// </summary>
         [JsonPropertyName("clientOid"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
         public string? ClientOrderId { get; set; }
+        /// <summary>
+        /// Self Trade Prevention mode
+        /// </summary>
+        [JsonPropertyName("stpMode"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault), JsonConverter(typeof(CryptoExchange.Net.Converters.SystemTextJson.EnumConverter))]
+        public SelfTradePreventionMode? StpMode { get; set; }
+        /// <summary>
+        /// Take profit price
+        /// </summary>
+        [JsonPropertyName("presetTakeProfitPrice"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault), JsonConverter(typeof(CryptoExchange.Net.Converters.SystemTextJson.DecimalStringWriterConverter))]
+        public decimal? PresetTakeProfitPrice { get; set; }
+        /// <summary>
+        /// Execute take profit price
+        /// </summary>
+        [JsonPropertyName("executeTakeProfitPrice"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault), JsonConverter(typeof(CryptoExchange.Net.Converters.SystemTextJson.DecimalStringWriterConverter))]
+        public decimal? ExecuteTakeProfitPrice { get; set; }
+        /// <summary>
+        /// Stop loss price
+        /// </summary>
+        [JsonPropertyName("presetStopLossPrice"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault), JsonConverter(typeof(CryptoExchange.Net.Converters.SystemTextJson.DecimalStringWriterConverter))]
+        public decimal? PresetStopLossPrice { get; set; }
+        /// <summary>
+        /// Execute stop loss price
+        /// </summary>
+        [JsonPropertyName("executeStopLossPrice"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault), JsonConverter(typeof(CryptoExchange.Net.Converters.SystemTextJson.DecimalStringWriterConverter))]
+        public decimal? ExecuteStopLossPrice { get; set; }
     }
 }
